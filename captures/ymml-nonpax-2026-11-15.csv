@@ -1,0 +1,19 @@
+date,direction,category,callsign,icao24,registration,type,operator,other_airport_icao_est,first_seen_local,last_seen_local,notes
+2026-11-15,arrival,other,JST917,7c7891,,,,YBTL,2026-11-14T21:25:33,2026-11-15T00:22:29,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-11-15,arrival,other,QFA36,7c1479,VH-EBV,A332,Qantas,WSSS,2026-11-14T23:02:32,2026-11-15T05:49:43,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-11-15,departure,freighter,TMN8,7c1795,VH-EXZ,B763,Tasman Cargo Airlines,NZAA,2026-11-15T00:01:54,2026-11-15T02:57:40,
+2026-11-15,departure,other,SIA7294,76ccd0,9V-SFP,B744,Singapore Airlines,NZAA,2026-11-15T01:15:07,2026-11-15T04:06:13,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-11-15,departure,other,QLK1250,7c78ab,,,,YBBN,2026-11-15T06:04:53,2026-11-15T07:57:28,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-11-15,arrival,other,SIA7293,76ccd0,9V-SFP,B744,Singapore Airlines,NZAA,2026-11-15T06:55:00,2026-11-15T10:38:43,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-11-15,arrival,other,QQE152,06a1d3,A7-CGO,G650,Qatar Executive,PHNL,2026-11-15T11:31:58,2026-11-15T22:23:02,
+2026-11-15,arrival,freighter,TMN32,7c1acf,VH-FKX,B763,Tasman Cargo Airlines,VHHH,2026-11-15T12:00:58,2026-11-15T20:35:51,
+2026-11-15,departure,private,UBH,7c656b,VH-UBH,GL6T,Up Aviation P/L,YBCG,2026-11-15T12:12:21,2026-11-15T13:50:15,
+2026-11-15,departure,other,SIA7293,76ccd0,9V-SFP,B744,Singapore Airlines,WSSS,2026-11-15T12:39:29,2026-11-15T19:55:47,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-11-15,arrival,private,YUL,7c7c5b,VH-YUL,C560,Yulgibar Pastoral Company P/L,YBYL,2026-11-15T13:45:01,2026-11-15T15:43:56,
+2026-11-15,arrival,freighter,AHK8061,789278,B-LDY,A333,Air Hong Kong,VHHH,2026-11-15T13:57:16,2026-11-15T22:35:42,
+2026-11-15,arrival,other,LR9532,7c6ae5,VH-VEF,SF34,Link Airways,YBBN,2026-11-15T14:00:59,2026-11-15T18:48:14,
+2026-11-15,arrival,private,UBH,7c656b,VH-UBH,GL6T,Up Aviation P/L,YBCG,2026-11-15T14:41:30,2026-11-15T16:46:57,
+2026-11-15,arrival,other,CEB049,758707,RP-C3905,A339,Cebu Pacific Air,RPLL,2026-11-15T16:21:00,2026-11-15T23:48:29,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-11-15,departure,other,QLK57D,7c39f1,VH-LQB,DH8D,QantasLink,YDPO,2026-11-15T16:36:12,2026-11-15T17:08:13,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-11-15,departure,private,YUL,7c7c5b,VH-YUL,C560,Yulgibar Pastoral Company P/L,YMEN,2026-11-15T16:53:42,2026-11-15T17:12:23,
+2026-11-15,departure,freighter,TMN231,7c1acf,VH-FKX,B763,Tasman Cargo Airlines,VHHH,2026-11-15T22:58:22,2026-11-16T08:00:39,
