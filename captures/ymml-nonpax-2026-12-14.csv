@@ -1,0 +1,39 @@
+date,direction,category,callsign,icao24,registration,type,operator,other_airport_icao_est,first_seen_local,last_seen_local,notes
+2026-12-14,arrival,other,MAS148,7505bc,9M-MNP,A339,,,,2026-12-14T17:03:55,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,arrival,other,UAL60,a31a77,N29985,B789,United Airlines,KSFO,2026-12-13T20:20:33,2026-12-14T11:27:26,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,arrival,other,JST917,7c0461,VH-A5F,A20N,,YBTL,2026-12-13T21:27:30,2026-12-14T00:16:23,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,arrival,other,QLK1271,7c78b3,VH-X4L,BCS3,,YBBN,2026-12-13T22:10:32,2026-12-14T00:19:54,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,arrival,other,QFA040,7c1473,VH-EBP,A332,Qantas,WIII,2026-12-14T00:11:41,2026-12-14T06:03:08,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,arrival,other,VOZ710,7c7a3d,VH-YFJ,B738,Virgin Australia,YPPH,2026-12-14T03:03:32,2026-12-14T06:16:57,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,arrival,other,SIA7293,76cccf,9V-SFO,B744,Singapore Airlines,NZAA,2026-12-14T03:20:00,2026-12-14T07:06:52,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,departure,other,QLK1250,7c78b1,VH-X4J,BCS3,,YBBN,2026-12-14T06:06:15,2026-12-14T07:59:57,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,departure,other,JST560,7c4a43,VH-OYD,A21N,Jetstar Airways,YBBN,2026-12-14T06:08:03,2026-12-14T07:57:14,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,arrival,other,VOZ800,7c6d32,VH-VUS,B738,Virgin Australia,YSSY,2026-12-14T06:15:50,2026-12-14T07:26:58,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,arrival,other,JST503,7c6b30,VH-VGI,A320,Jetstar Airways,YSSY,2026-12-14T06:40:25,2026-12-14T08:09:52,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,arrival,other,JST771,7c6c90,VH-VQA,A320,Jetstar Airways,YPAD,2026-12-14T06:46:42,2026-12-14T08:02:49,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,departure,other,LR3394,7c6ae1,VH-VEB,SF34,Link Airways,YBBN,2026-12-14T08:07:23,2026-12-14T12:38:19,
+2026-12-14,departure,other,QFA675,7c6dbb,VH-VYL,B738,Qantas,YPAD,2026-12-14T08:22:01,2026-12-14T09:25:25,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,arrival,other,VOZ824,7c7a45,VH-YFR,B738,Virgin Australia,YSSY,2026-12-14T09:25:44,2026-12-14T10:39:58,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,departure,other,JST510,7c6d7b,VH-VWT,A321,Jetstar Airways,YSSY,2026-12-14T09:43:33,2026-12-14T10:49:22,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,departure,other,SIA7293,76cccf,9V-SFO,B744,Singapore Airlines,WSSS,2026-12-14T09:55:07,2026-12-14T17:18:16,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,arrival,freighter,AHK8061,789283,B-LKD,A333,,VHHH,2026-12-14T10:37:49,2026-12-14T19:15:28,
+2026-12-14,departure,private,VHUBH,7c656b,VH-UBH,GL6T,Up Aviation P/L,WSSL,2026-12-14T10:54:22,2026-12-14T18:33:40,
+2026-12-14,arrival,other,CT843,7caf5e,VH-8XC,DH8D,Nexus,YMAY,2026-12-14T10:56:12,2026-12-14T11:38:21,
+2026-12-14,arrival,other,QFA50,7c1472,VH-EBO,A332,Qantas,RJAA,2026-12-14T11:36:36,2026-12-14T21:28:28,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,arrival,other,QFA441,7c77fc,VH-XZI,B738,Qantas,YSSY,2026-12-14T12:13:43,2026-12-14T13:27:53,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,departure,other,CT844,7caf5e,VH-8XC,DH8D,Nexus,YSTW,2026-12-14T13:04:50,2026-12-14T14:40:46,
+2026-12-14,arrival,other,CPA020,780a3e,B-LJI,B748,Cathay Pacific Airways,YSSY,2026-12-14T14:11:31,2026-12-14T15:21:26,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,arrival,other,JGS,7c2e7a,VH-JGS,E145,Australian Corporate Jet Centres P/L,YBBN,2026-12-14T14:31:44,2026-12-14T16:50:13,
+2026-12-14,arrival,private,OFJ,7c479d,VH-OFJ,H25B,Australian Corporate Jet Centres P/L,YMLT,2026-12-14T15:22:17,2026-12-14T16:12:34,
+2026-12-14,arrival,freighter,HKC672,780a43,B-LNW,A332,Hong Kong Air Cargo,YBBN,2026-12-14T17:54:49,2026-12-14T20:05:29,
+2026-12-14,arrival,freighter,PHA73,7c561d,VH-RAN,B738,,NZAA,2026-12-14T18:20:20,2026-12-14T22:17:54,
+2026-12-14,departure,other,CPA020,780a3e,B-LJI,B748,Cathay Pacific Airways,VHHH,2026-12-14T18:31:00,2026-12-15T03:10:23,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,departure,freighter,N918TA,acb60d,N918TA,G650,Executive Logistics Solutions LLC,PHIK,2026-12-14T19:19:36,2026-12-15T04:55:17,
+2026-12-14,arrival,other,LR9532,7c6ae5,VH-VEF,SF34,Link Airways,YCPK,2026-12-14T19:46:51,2026-12-14T21:09:59,
+2026-12-14,departure,freighter,TMN8,7c1795,VH-EXZ,B763,Tasman Cargo Airlines,NZAA,2026-12-14T21:04:38,2026-12-15T00:04:37,
+2026-12-14,departure,freighter,AHK8062,789283,B-LKD,A333,,VHHH,2026-12-14T21:30:44,2026-12-15T06:39:13,
+2026-12-14,departure,other,QFA498,7c47b9,VH-OGB,A21N,,YSSY,2026-12-14T21:34:01,2026-12-14T22:50:22,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,departure,other,QFA490,7c47ba,,,,YSSY,2026-12-14T21:41:05,2026-12-14T22:58:28,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,departure,freighter,HKC672,780a43,B-LNW,A332,Hong Kong Air Cargo,VHHH,2026-12-14T23:06:06,2026-12-15T08:20:10,
+2026-12-14,departure,other,QTR20V,06a1bb,A7-BEE,B77W,Qatar Airways,,2026-12-14T23:50:44,2026-12-15T21:00:00,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-14,departure,freighter,PHA74,7c561d,VH-RAN,B738,,NZAA,2026-12-14T23:53:00,2026-12-15T02:52:26,
