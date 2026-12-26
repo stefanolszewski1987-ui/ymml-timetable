@@ -1,0 +1,66 @@
+date,direction,category,callsign,icao24,registration,type,operator,other_airport_icao_est,first_seen_local,last_seen_local,notes
+2026-12-24,arrival,other,00000000,7c78aa,VH-X4C,BCS3,QantasLink,,,2026-12-24T18:01:22,
+2026-12-24,arrival,other,LAN804,e80447,CC-BGE,B789,LATAM Airlines,,,2026-12-24T12:48:27,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,arrival,other,QFA782,7c6ddc,VH-VZI,B738,Qantas,YPPH,2026-12-23T20:33:00,2026-12-24T00:17:58,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,arrival,freighter,QFA7215,c829c8,ZK-AWK,B738,,YPPH,2026-12-23T20:48:08,2026-12-24T00:33:56,
+2026-12-24,arrival,freighter,TFX11,c82aff,ZK-TXB,B738,Texel Air Australasia,YPPH,2026-12-23T21:43:22,2026-12-24T01:23:19,
+2026-12-24,arrival,other,VOZ1298,7c6d38,VH-VUY,B738,Virgin Australia,,2026-12-23T21:56:19,2026-12-24T00:52:52,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,arrival,other,VOZ750,7c7c9b,VH-YWD,B738,Virgin Australia,YBCG,2026-12-23T22:06:21,2026-12-24T00:11:26,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,arrival,other,JST451,7c6b0c,VH-VFI,A320,Jetstar Airways,YBCG,2026-12-23T22:08:13,2026-12-24T00:08:57,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,arrival,other,JST575,7c6b1c,VH-VFY,A320,Jetstar Airways,YBBN,2026-12-23T22:17:15,2026-12-24T00:26:25,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,arrival,freighter,QFA7398,7c66e2,VH-ULW,A321,Qantas Freight,YPPH,2026-12-23T22:17:52,2026-12-24T02:01:45,
+2026-12-24,arrival,private,OMJ,7c4899,VH-OMJ,C208,Macquarie Air P/L,YSBK,2026-12-23T22:26:03,2026-12-24T00:55:18,
+2026-12-24,arrival,freighter,QFA7345,7c1468,VH-EBE,A332,Qantas Freight,AU-0539,2026-12-23T22:51:31,2026-12-24T00:19:29,
+2026-12-24,arrival,other,JST539,7c6b0f,VH-VFL,A320,Jetstar Airways,YSSY,2026-12-23T22:54:19,2026-12-24T00:04:55,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,arrival,other,VOZ898,7cad41,VH-8IB,B38M,Virgin Australia,YSSY,2026-12-23T22:59:31,2026-12-24T00:12:16,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,arrival,freighter,NCR8847,aad5f0,N798CA,B77L,National Air Cargo Group Inc,AE-0221,2026-12-23T23:06:45,2026-12-24T12:26:17,
+2026-12-24,arrival,other,JST744,7c0461,VH-A5F,A20N,,YMLT,2026-12-23T23:18:52,2026-12-24T00:17:13,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,arrival,freighter,QFA7335,7c66e4,VH-ULY,A321,Qantas Freight,YBBN,2026-12-23T23:30:21,2026-12-24T01:30:58,
+2026-12-24,arrival,freighter,QFA7382,c8059c,ZK-TXH,B738,,AU-0539,2026-12-23T23:36:04,2026-12-24T00:41:27,
+2026-12-24,arrival,freighter,QFA7212,c82a2c,ZK-AWA,B734,Airwork NZ,AU-0539,2026-12-23T23:57:36,2026-12-24T01:04:26,
+2026-12-24,departure,other,CAL058,899043,B-18920,A359,,RCTP,2026-12-24T00:08:44,2026-12-24T08:45:35,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,departure,other,QFA49,7c1476,VH-EBS,A332,Qantas,RJAA,2026-12-24T00:12:08,2026-12-24T09:57:52,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,departure,other,CSN344,78193a,B-30F0,A359,China Southern Airlines,ZGGG,2026-12-24T00:13:24,2026-12-24T08:52:45,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,arrival,freighter,QFA7343,7c7544,VH-XF6,A321,Qantas Freight,AU-0539,2026-12-24T00:19:47,2026-12-24T01:43:26,
+2026-12-24,departure,freighter,QFA7386,7c66cf,VH-ULD,A321,Qantas Freight,AU-0539,2026-12-24T00:26:04,2026-12-24T01:51:28,
+2026-12-24,departure,other,VOZ1334,7c6d30,VH-VUQ,B738,Virgin Australia,YCBG,2026-12-24T00:38:01,2026-12-24T01:36:29,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,departure,freighter,TFX93,c842c7,ZK-TXF,B738,,,2026-12-24T00:52:30,2026-12-24T01:29:47,
+2026-12-24,arrival,freighter,TMN7,7c76c4,VH-XQU,B763,Tasman Cargo Airlines,NZAA,2026-12-24T01:03:32,2026-12-24T04:29:45,
+2026-12-24,departure,other,JST576,7c6b1c,VH-VFY,A320,Jetstar Airways,YBBN,2026-12-24T01:22:36,2026-12-24T03:19:25,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,arrival,freighter,TFX42,c82ae2,ZK-TXD,B738,Texel Air Australasia,YBBN,2026-12-24T01:25:54,2026-12-24T03:26:45,
+2026-12-24,departure,freighter,QFA7383,c8059c,ZK-TXH,B738,,AU-0539,2026-12-24T01:36:38,2026-12-24T02:57:25,
+2026-12-24,departure,private,OMJ,7c4899,VH-OMJ,C208,Macquarie Air P/L,YSBK,2026-12-24T01:52:25,2026-12-24T03:47:26,
+2026-12-24,departure,freighter,QFA7359,7c1468,VH-EBE,A332,Qantas Freight,YPPH,2026-12-24T02:05:41,2026-12-24T05:29:26,
+2026-12-24,departure,freighter,QFA7213,c82a2c,ZK-AWA,B734,Airwork NZ,AU-0539,2026-12-24T02:06:00,2026-12-24T03:24:42,
+2026-12-24,departure,freighter,TFX23,c82aff,ZK-TXB,B738,Texel Air Australasia,YBBN,2026-12-24T02:07:34,2026-12-24T04:01:58,
+2026-12-24,arrival,freighter,QFA7305,7c7545,VH-XF7,A21N,,YBBN,2026-12-24T02:10:30,2026-12-24T04:12:28,
+2026-12-24,arrival,freighter,TFX94,c842c7,ZK-TXF,B738,,YMLT,2026-12-24T02:37:05,2026-12-24T03:30:48,
+2026-12-24,departure,freighter,QFA7353,7c66e4,VH-ULY,A321,Qantas Freight,YBBN,2026-12-24T03:01:33,2026-12-24T04:51:21,
+2026-12-24,departure,freighter,QFA7216,c829c8,ZK-AWK,B738,,YPAD,2026-12-24T03:03:15,2026-12-24T04:04:27,
+2026-12-24,departure,freighter,QFA7304,7c7544,VH-XF6,A321,Qantas Freight,AU-0539,2026-12-24T03:04:02,2026-12-24T04:21:28,
+2026-12-24,departure,freighter,QFA7356,7c66e2,VH-ULW,A321,Qantas Freight,YMLT,2026-12-24T03:09:00,2026-12-24T04:02:55,
+2026-12-24,arrival,other,JST971,7c4a45,VH-OYF,A21N,Jetstar Airways,YPPH,2026-12-24T03:12:11,2026-12-24T06:46:28,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,departure,freighter,QFA7394,c828d4,ZK-FXL,B734,Airwork NZ,YPAD,2026-12-24T03:21:37,2026-12-24T04:23:12,
+2026-12-24,departure,freighter,TFX12,c842c7,ZK-TXF,B738,,YPPH,2026-12-24T04:17:31,2026-12-24T07:40:09,
+2026-12-24,departure,freighter,TFX36,c82ae2,ZK-TXD,B738,Texel Air Australasia,YPAD,2026-12-24T04:22:02,2026-12-24T05:24:01,
+2026-12-24,arrival,other,JST431,7c0462,VH-A5G,A20N,,YBCG,2026-12-24T07:14:33,2026-12-24T09:12:29,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,arrival,other,QFA674,7c6db0,VH-VYA,B738,Qantas,YPAD,2026-12-24T08:23:26,2026-12-24T09:31:46,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,arrival,other,JST698,7c6c99,VH-VQJ,A320,Jetstar Airways,YLAG,2026-12-24T08:25:00,2026-12-24T09:18:29,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,departure,other,LR3394,7c6ae3,VH-VED,SF34,Link Airways,YBBN,2026-12-24T08:29:15,2026-12-24T12:58:54,
+2026-12-24,departure,private,BMW,7c06d6,VH-BMW,H25B,Australian Corporate Jet Centres P/L,YBNA,2026-12-24T08:41:19,2026-12-24T10:36:56,
+2026-12-24,departure,other,JST780,7c6c97,VH-VQH,A320,Jetstar Airways,YPAD,2026-12-24T09:57:10,2026-12-24T10:58:59,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,departure,other,JST043,7c47a9,VH-OFV,A21N,Jetstar Airways,,2026-12-24T10:06:55,2026-12-24T11:59:58,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,arrival,other,JST843,7c0460,VH-A5E,A20N,,YBPN,2026-12-24T10:12:26,2026-12-24T12:57:26,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,arrival,other,QFA768,7c6d96,VH-VXK,B738,Qantas,YPPH,2026-12-24T10:16:54,2026-12-24T13:58:25,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,departure,other,VOZ833,7c6c55,VH-VON,B738,Virgin Australia,YSSY,2026-12-24T11:00:39,2026-12-24T12:21:24,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,arrival,other,VOZ323,7c7bc6,VH-YQG,B738,Virgin Australia,YMML,2026-12-24T11:23:56,2026-12-24T11:36:56,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,arrival,other,JST885,7c6b1b,VH-VFX,A320,Jetstar Airways,YHBA,2026-12-24T11:37:12,2026-12-24T13:52:45,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,arrival,private,BMW,7c06d6,VH-BMW,H25B,Australian Corporate Jet Centres P/L,YBNA,2026-12-24T11:40:24,2026-12-24T13:32:53,
+2026-12-24,departure,other,VOZ223,7c7bcc,VH-YQM,B738,Virgin Australia,YMML,2026-12-24T12:51:30,2026-12-24T13:03:11,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,departure,other,JST476,7c6b3c,VH-VGU,A320,Jetstar Airways,YWLM,2026-12-24T13:40:41,2026-12-24T15:11:15,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,departure,other,JST678,7c045d,VH-A5B,A20N,,YMML,2026-12-24T13:45:32,2026-12-24T13:58:28,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,departure,other,VOZ329,7c2ba8,VH-IWQ,B738,Virgin Australia,YBBN,2026-12-24T13:58:36,2026-12-24T15:49:39,"airline callsign not on the board: ferry/positioning, charter or a missed match"
+2026-12-24,departure,freighter,NCR8847,aad5f0,N798CA,B77L,National Air Cargo Group Inc,YMAV,2026-12-24T15:54:04,2026-12-24T16:23:24,
+2026-12-24,arrival,private,YUL,7c7c5b,VH-YUL,C560,Yulgibar Pastoral Company P/L,YMEN,2026-12-24T16:53:24,2026-12-24T17:41:57,
+2026-12-24,departure,freighter,TMN8,7c76c4,VH-XQU,B763,Tasman Cargo Airlines,NZAA,2026-12-24T20:33:03,2026-12-24T23:43:17,
+2026-12-24,departure,other,QLK1984,7c68a8,VH-UYI,E190,Alliance Airlines,YBBN,2026-12-24T21:36:02,2026-12-24T23:34:48,"airline callsign not on the board: ferry/positioning, charter or a missed match"
